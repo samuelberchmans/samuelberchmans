@@ -1,9 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200§ion=header&text=Samuel%20Berchmans%20A.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Undergrad%20%7C%20Google%20Student%20Ambassador&descAlignY=58&descSize=16" width="100%" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8¢er=true&vCenter=true&width=700&lines=B.Tech+AI+%26+Data+Science+%40+JNNIE+Chennai;Google+Student+Ambassador+(GID%3A+6814);Building+RAG+Pipelines%2C+AI+Agents+%26+Web+Apps;Japanese+NAT-TEST+N5+Certified+%7C+Learning+N4" alt="Typing SVG" />
-  </a>
+# Hi there, I'm Samuel Berchmans A. 👋
+
+### **B.Tech AI & Data Science @ JNNIE Chennai | Google Student Ambassador (GID: 6814)**
+
+![Status](https://img.shields.io/badge/Focus-RAG%20%7C%20AI%20Agents%20%7C%20Data%20Analytics-38BDF8?style=flat-square)
+![Japanese](https://img.shields.io/badge/Japanese-NAT--TEST%20N5%20Certified-BC002D?style=flat-square)
+![Location](https://img.shields.io/badge/Location-Chennai%2C%20India-10B981?style=flat-square)
+
 </div>
 
 <p align="center">

@@ -2,7 +2,7 @@
 
 # Hi there, I'm Samuel Berchmans A. 👋
 
-### **B.Tech AI & Data Science @ JNNIE Chennai | Google Student Ambassador (GID: 6814)**
+### **Aspiring Data Analyst | Google Student Ambassador | Data Science Intern @Elewate | Artificial Intelligence | Graphic Designer Intern @Thiranex | N5 Certified | Data Analysis Intern @Codec | B. Tech AI & DS student @JNNIE**
 
 ![Status](https://img.shields.io/badge/Focus-RAG%20%7C%20AI%20Agents%20%7C%20Data%20Analytics-38BDF8?style=flat-square)
 ![Japanese](https://img.shields.io/badge/Japanese-NAT--TEST%20N5%20Certified-BC002D?style=flat-square)

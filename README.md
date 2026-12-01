@@ -58,8 +58,9 @@
 | :--- | :--- | :--- |
 | **[WeatherGuard-AI](https://github.com/samuelberchmans/WeatherGuard-AI)** | AI-powered weather forecasting & bust detection web application | `Python` `Flask` `HTML/CSS` |
 | **[Studygrid-planner](https://github.com/samuelberchmans/Studygrid-planner)** | Modern timetable & daily routine organizer with drag-and-drop scheduling | `HTML` `CSS` `JavaScript` |
-| **[Easy-Resume](https://github.com/samuelberchmans/Easy-Resume)** | Fast browser-based resume & CV builder with instant templates | `HTML` `CSS` `JavaScript` |
-| **[Sky-Drive-X](https://github.com/samuelberchmans/Sky-Drive-X)** | Futuristic space car arcade game with unlockable skins & score tracking | `HTML` `CSS` `JavaScript` |
+| **[CodeAlpha Face Recognition](https://github.com/samuelberchmans/CodeAlpha_FaceRecognition)** | Real-time computer vision face detection and recognition system | `Python` `OpenCV` `AI` |
+| **[CodeAlpha Language Translation](https://github.com/samuelberchmans/CodeAlpha_LanguageTranslation)** | Multi-language text translation tool built for seamless cross-language communication | `Python` `NLP` `AI` |
+| **[CodeAlpha Music Generation](https://github.com/samuelberchmans/CodeAlpha_MusicGeneration)** | AI-driven automated music composition and sequence generation model | `Python` `Deep Learning` `AI` |
 
 ---
 
